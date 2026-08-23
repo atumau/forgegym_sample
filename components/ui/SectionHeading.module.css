@@ -1,0 +1,57 @@
+.head {
+  margin-bottom: 1.5rem;
+  max-width: 40rem;
+}
+
+.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.45rem;
+}
+
+.center .meta {
+  justify-content: center;
+}
+
+.index {
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  color: var(--color-orange);
+}
+
+.eyebrow {
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.title {
+  font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+  max-width: 24ch;
+  line-height: 1.18;
+}
+
+.center .title {
+  margin-inline: auto;
+}
+
+.body {
+  margin-top: 0.55rem;
+  color: var(--color-text-muted);
+  max-width: 38rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.center .body {
+  margin-inline: auto;
+}

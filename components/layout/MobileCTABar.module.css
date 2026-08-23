@@ -1,0 +1,42 @@
+.bar {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .bar {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 55;
+    background: #0d0d0f;
+    border-top: 1px solid var(--color-line);
+    padding: 0.55rem 0.7rem calc(0.55rem + env(safe-area-inset-bottom));
+    gap: 0.5rem;
+  }
+
+  .book,
+  .wa {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    font-family: var(--font-label);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    border-radius: var(--radius-pill);
+  }
+
+  .book {
+    background: var(--color-orange);
+    color: #140800;
+  }
+
+  .wa {
+    border: 1px solid var(--color-line-strong);
+  }
+}

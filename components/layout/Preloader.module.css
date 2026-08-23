@@ -1,0 +1,38 @@
+.screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #070708;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 1.2rem;
+}
+
+.kicker {
+  font-family: var(--font-label);
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.word {
+  display: flex;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 8vw, 3.6rem);
+  letter-spacing: 0.16em;
+  line-height: 1;
+}
+
+.word span {
+  display: inline-block;
+}
+
+.line {
+  width: min(220px, 40vw);
+  height: 2px;
+  background: var(--color-orange);
+  transform-origin: left;
+}

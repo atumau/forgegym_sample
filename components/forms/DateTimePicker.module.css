@@ -1,0 +1,144 @@
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.label {
+  font-family: var(--font-label);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.monthNav {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.monthNav button {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--color-line);
+}
+
+.monthNav button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.cal {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.3rem;
+}
+
+.wd {
+  text-align: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  padding-bottom: 0.3rem;
+}
+
+.day {
+  min-height: 42px;
+  border: 1px solid var(--color-line);
+  background: var(--color-bg);
+  font-size: 0.85rem;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+
+.day:hover:not(:disabled) {
+  border-color: var(--color-orange);
+}
+
+.day:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.sun {
+  color: var(--color-text-muted);
+}
+
+.sun em {
+  position: absolute;
+  bottom: 2px;
+  font-style: normal;
+  font-size: 0.5rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.sel {
+  background: var(--color-orange);
+  color: #140800;
+  border-color: var(--color-orange);
+}
+
+.slots {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+  margin-top: 0.8rem;
+}
+
+.slot {
+  min-height: 40px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  background: var(--color-bg);
+}
+
+.slot:hover:not(:disabled),
+.slotOn {
+  border-color: var(--color-orange);
+  color: var(--color-orange);
+}
+
+.slotOn {
+  background: rgba(255, 90, 31, 0.1);
+}
+
+.slot:disabled {
+  opacity: 0.35;
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin-top: 0.8rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .slots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

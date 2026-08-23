@@ -1,0 +1,131 @@
+.form {
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-line);
+  padding: 1.6rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.note {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.note a {
+  color: var(--color-orange);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.form label,
+.form legend {
+  display: grid;
+  gap: 0.4rem;
+  font-family: var(--font-label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+.form fieldset {
+  border: 0;
+}
+
+.form input,
+.form textarea {
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  padding: 0.75rem 0.85rem;
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 0.95rem;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: var(--color-orange);
+  outline: none;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+}
+
+.chips button {
+  min-height: 38px;
+  padding: 0 0.85rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  letter-spacing: 0;
+  text-transform: none;
+  font-family: var(--font-body);
+}
+
+.chips .on,
+.chips button:hover {
+  border-color: var(--color-orange);
+  color: var(--color-orange);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.fine {
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+}
+
+.fine a {
+  color: var(--color-orange);
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-line);
+}
+
+.ok {
+  border-color: var(--color-success);
+}
+
+.bad {
+  border-color: var(--color-danger);
+}
+
+.check {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-success);
+  color: #06210d;
+  display: grid;
+  place-items: center;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

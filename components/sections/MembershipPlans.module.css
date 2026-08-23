@@ -1,0 +1,100 @@
+.sec {
+  padding: var(--space-9) 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.card {
+  position: relative;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-line);
+  padding: 1.45rem 1.25rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.rec {
+  border-color: var(--color-orange);
+  box-shadow: var(--shadow-glow);
+  background:
+    radial-gradient(120% 80% at 50% 0%, rgba(255, 90, 31, 0.14), transparent 55%),
+    var(--color-bg-elevated);
+  padding-top: 2.35rem;
+}
+
+.badge {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  font-family: var(--font-label);
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #140800;
+  background: var(--color-orange);
+  padding: 0.25rem 0.55rem;
+}
+
+.name {
+  font-family: var(--font-label);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.35rem);
+  line-height: 1.15;
+  margin: 0.35rem 0 0.25rem;
+}
+
+.price span {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-left: 0.3rem;
+}
+
+.tag {
+  color: var(--color-text-muted);
+  margin-bottom: 1.4rem;
+}
+
+.card ul {
+  display: grid;
+  gap: 0.65rem;
+  margin-bottom: 1.8rem;
+}
+
+.card li {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  font-size: 0.95rem;
+}
+
+.card li svg {
+  color: var(--color-orange);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.cta {
+  margin-top: auto;
+  display: grid;
+  gap: 0.6rem;
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

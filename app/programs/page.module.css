@@ -1,0 +1,109 @@
+.block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  padding: 2rem 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.flip {
+  direction: rtl;
+}
+
+.flip > * {
+  direction: ltr;
+}
+
+.media img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-line);
+}
+
+.eye {
+  font-family: var(--font-label);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--color-orange);
+  margin-bottom: 0.6rem;
+}
+
+.block h2 {
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  line-height: 1.18;
+  margin-bottom: 0.7rem;
+}
+
+.body {
+  color: var(--color-text-muted);
+  margin-bottom: 1.2rem;
+}
+
+.block ul {
+  display: grid;
+  gap: 0.45rem;
+  margin-bottom: 1.5rem;
+}
+
+.block li {
+  color: var(--color-text-primary);
+  padding-left: 1rem;
+  position: relative;
+}
+
+.block li::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: var(--color-orange);
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+}
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.faq {
+  padding: 2rem 0 1rem;
+}
+
+.faq h2 {
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  line-height: 1.18;
+  margin-bottom: 1.1rem;
+}
+
+.faq dl {
+  display: grid;
+  gap: 1.2rem;
+  max-width: 46rem;
+}
+
+.faq dt {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  line-height: 1.25;
+  margin-bottom: 0.3rem;
+}
+
+.faq dd {
+  color: var(--color-text-muted);
+}
+
+.faqCta {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 800px) {
+  .block,
+  .flip {
+    grid-template-columns: 1fr;
+    direction: ltr;
+  }
+}
